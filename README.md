@@ -87,3 +87,7 @@ Pre-trained `rep_small` weights are included in `exp2/runs/`:
 
 - RepVGG-style models (`rep_small`, `repmbv4.py`) use multi-branch training for better accuracy and can be fused into single-branch inference.
 - Label files in `datasets/yolo_label/` are for object tracking tasks via ByteTrack.
+
+---
+
+More details coming soon.
