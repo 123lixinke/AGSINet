@@ -16,8 +16,10 @@ build/
 *.engine
 *.trt
 
-# Training artifacts
-exp2/runs/
+# Training artifacts - except two specific weights
+exp2/runs/*.pth
+!exp2/runs/rep_small_batch1_best.pth
+!exp2/runs/rep_small_batch2_best.pth
 
 # Datasets - large files
 datasets/videos/
