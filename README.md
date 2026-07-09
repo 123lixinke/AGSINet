@@ -29,19 +29,6 @@ AGSINet/
     └── rt_classify/               # Classification images (train/val/test)
 ```
 
-## Supported Models (Classification)
-
-| Model | File | Params | Notes |
-|---|---|---|---|
-| rep_small | `RepMnv4.py` | ~1.4M | MobileNetV4 + RepVGG fusion |
-| mnv4_small | `mnv4.py` | ~1.4M | Conv-only MobileNetV4 |
-| effnetv2_s | `effnet.py` | ~21.5M | EfficientNetV2-S |
-| ghostnet | `ghostnet.py` | ~5.2M | GhostNet |
-| resnet18 | `ResNet.py` | ~11.2M | Custom ResNet18 |
-| resnet50 | `ResNet.py` | ~23.5M | Custom ResNet50 |
-| densenet121 | `densenet.py` | ~8.0M | torchvision DenseNet121 |
-| resnext50 | `train_clsv2.py` | ~25.0M | torchvision ResNeXt50 |
-
 ## Dataset
 
 Download datasets from Baidu Pan:
